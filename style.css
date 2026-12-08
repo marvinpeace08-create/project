@@ -1,0 +1,304 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f5f5f2;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 7%;
+    background: #17232d;
+    color: white;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    color: #17232d;
+    border-radius: 5px;
+}
+
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a.active {
+    color: #e2a23b;
+}
+
+.page-hero h1 {
+    max-width: 650px;
+    margin: 0 0 12px;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.15;
+}
+
+.page-hero p {
+    max-width: 620px;
+}
+
+.button {
+    display: inline-block;
+    margin: 8px 10px 0 0;
+    padding: 11px 18px;
+    background: #17232d;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.page-hero {
+    padding: 65px 7%;
+    background: #e8eceb;
+}
+
+main section {
+    padding: 35px 7%;
+}
+
+main h2 {
+    color: #17232d;
+}
+
+.home-section {
+    padding: 45px 7%;
+}
+
+.home-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 28px;
+}
+
+.home-intro h1 {
+    max-width: 700px;
+    margin: 0 auto 12px;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.15;
+    color: #17232d;
+}
+
+.home-intro p {
+    max-width: 650px;
+    margin: 0 auto 18px;
+}
+
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.home-card {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.home-card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.home-card h2 {
+    margin: 15px 16px 5px;
+    font-size: 20px;
+}
+
+.home-card p {
+    margin: 0 16px 18px;
+}
+
+.why-us {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+.why-us p {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 14px;
+    background: white;
+    border-radius: 5px;
+}
+
+.service-row {
+    margin: 14px 0;
+    padding: 18px;
+    background: white;
+    border-radius: 5px;
+}
+
+.service-row h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+}
+
+.service-row p {
+    margin: 5px 0;
+}
+
+.service-tag {
+    color: #9a6419;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.contact-info {
+    margin: 35px 7% 0;
+    padding: 22px;
+    background: white;
+    border-radius: 6px;
+}
+
+.contact-form-section {
+    padding: 25px 7% 35px;
+}
+
+.contact-form {
+    padding: 22px;
+    background: white;
+    border-radius: 6px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+.contact-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.contact-form button {
+    margin-top: 15px;
+    padding: 11px 18px;
+    background: #17232d;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+footer {
+    margin-top: auto;
+    padding: 28px 7%;
+    background: #17232d;
+    color: white;
+    text-align: center;
+}
+
+footer h2 {
+    margin-top: 0;
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer p:last-child {
+    margin-bottom: 0;
+    font-size: 13px;
+    color: #cbd2d6;
+}
+
+@media (max-width: 600px) {
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .page-hero {
+        padding: 42px 6%;
+    }
+
+    main section {
+        padding: 28px 6%;
+    }
+
+    .home-section {
+        padding: 28px 6%;
+    }
+
+    .home-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-card img {
+        height: 220px;
+    }
+
+    .section {
+        padding: 28px 6%;
+    }
+
+    .contact-info {
+        margin: 28px 6% 0;
+    }
+
+    .contact-form-section {
+        padding: 20px 6% 28px;
+    }
+}
