@@ -75,16 +75,6 @@ nav a.active {
     max-width: 620px;
 }
 
-.button {
-    display: inline-block;
-    margin: 8px 10px 0 0;
-    padding: 11px 18px;
-    background: #17232d;
-    color: white;
-    text-decoration: none;
-    border-radius: 4px;
-}
-
 .page-hero {
     padding: 65px 7%;
     background: #e8eceb;
@@ -178,13 +168,6 @@ main h2 {
 
 .service-row p {
     margin: 5px 0;
-}
-
-.service-tag {
-    color: #9a6419;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1px;
 }
 
 .contact-info {
