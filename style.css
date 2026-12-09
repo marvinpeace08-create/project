@@ -154,22 +154,6 @@ main h2 {
     border-radius: 5px;
 }
 
-.service-row {
-    margin: 14px 0;
-    padding: 18px;
-    background: white;
-    border-radius: 5px;
-}
-
-.service-row h2 {
-    margin: 0 0 6px;
-    font-size: 20px;
-}
-
-.service-row p {
-    margin: 5px 0;
-}
-
 .contact-info {
     margin: 35px 7% 0;
     padding: 22px;
